@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "A lightweight personal AI assistant workspace with live tool execution, tasks, long-term memory, local workspace files, and cross-platform Open WebUI setup generators for Linux and Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
